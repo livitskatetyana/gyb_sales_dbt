@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: fct_sales
+    description: "Таблиця фактів продажів з усіма обчисленими полями"
+    columns:
+      - name: reference_id
+        description: "Унікальний ID продажу"
+        tests:
+          - not_null
+
+      - name: product_name
+        description: "Назва проданого продукту"
+        tests:
+          - not_null
+
+      - name: sales_agents
+        description: "Імена агентів, які брали участь у продажі"
+        tests:
+          - not_null
+
+      - name: country
+        description: "Країна покупця"
+        tests:
+          - not_null
+
+      - name: revenue_with_rebills
+        description: "Доход компанії з урахуванням ребілів та повернень"
+        tests:
+          - not_null
+
+      - name: discount_amount
+        description: "Сума знижки"
+        tests:
+          - not_null
+
+      - name: number_of_rebills
+        description: "Кількість ребілів"
+        tests:
+          - not_null
+
+      - name: returned_amount
+        description: "Сума повернення"
+        tests:
+          - not_null
+
